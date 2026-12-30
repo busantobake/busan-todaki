@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 독자 도메인을 연결하면 아래 주소의 https://busantodaki.co.kr/ 부분을 새 도메인으로 바꿔 주세요.
+Sitemap: https://busantodaki.co.kr/sitemap.xml
